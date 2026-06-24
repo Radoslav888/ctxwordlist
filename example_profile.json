@@ -1,0 +1,10 @@
+{
+  "org": "Northwind Coffee",
+  "industry": "coffee roasting",
+  "location": "Austin",
+  "products": ["ColdBrew", "RoastMaster"],
+  "people": ["jdoe", "msmith"],
+  "keywords": ["barista", "espresso"],
+  "important_years": [1998, 2015],
+  "notes": "Local roaster, sponsors a minor-league baseball team."
+}
